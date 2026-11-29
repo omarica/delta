@@ -1,7 +1,18 @@
 {
-  "generated": "2026-11-28T15:29:27.120Z",
+  "generated": "2026-11-29T15:30:58.936Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "hn-50676390",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-11-28T10:37:40Z",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "action": null,
+      "why": "972 points, 388 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50676390",
+      "score": 71
+    },
     {
       "id": "hn-50653477",
       "kind": "news",
@@ -9,20 +20,9 @@
       "date": "2026-11-26T09:44:23Z",
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "action": null,
-      "why": "421 points, 333 comments on Hacker News.",
+      "why": "422 points, 337 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50653477",
-      "score": 70
-    },
-    {
-      "id": "hn-50676390",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-11-28T10:37:40Z",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "action": null,
-      "why": "301 points, 101 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50676390",
-      "score": 67
+      "score": 69
     },
     {
       "id": "rel-openai/codex-rust-v0.172.0",
@@ -33,7 +33,7 @@
       "action": null,
       "why": "Press `Tab` to complete arguments for supported slash commands. For example, `/mcp lo` completes to `/mcp login`. · Jump between task groups in the agent command center with `Shift+Up` and `Shift+Down`.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
-      "score": 51
+      "score": 49
     },
     {
       "id": "cc-2.1.332-0",
@@ -45,7 +45,7 @@
       "why": "Added in v2.1.332.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "tipId": null,
-      "score": 41
+      "score": 39
     },
     {
       "id": "cc-2.1.332-1",
@@ -57,7 +57,7 @@
       "why": "Added in v2.1.332.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "tipId": null,
-      "score": 41
+      "score": 39
     }
   ],
   "more": [
@@ -71,7 +71,7 @@
       "why": "Added in v2.1.331.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
       "tipId": null,
-      "score": 39
+      "score": 37
     },
     {
       "id": "hn-50634426",
@@ -82,7 +82,7 @@
       "action": null,
       "why": "112 points, 113 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50634426",
-      "score": 36
+      "score": 35
     },
     {
       "id": "cc-2.1.332-2",
@@ -94,7 +94,7 @@
       "why": "Added in v2.1.332.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "tipId": null,
-      "score": 33
+      "score": 31
     },
     {
       "id": "cc-2.1.332-3",
@@ -106,7 +106,7 @@
       "why": "Added in v2.1.332.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "tipId": null,
-      "score": 33
+      "score": 31
     },
     {
       "id": "cc-2.1.332-5",
@@ -118,7 +118,7 @@
       "why": "Added in v2.1.332.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "tipId": null,
-      "score": 33
+      "score": 31
     },
     {
       "id": "cc-2.1.332-6",
@@ -130,7 +130,7 @@
       "why": "Added in v2.1.332.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "tipId": null,
-      "score": 33
+      "score": 31
     },
     {
       "id": "cc-2.1.332-7",
@@ -142,7 +142,7 @@
       "why": "Added in v2.1.332.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "tipId": null,
-      "score": 33
+      "score": 31
     },
     {
       "id": "cc-2.1.331-8",
@@ -154,7 +154,7 @@
       "why": "Added in v2.1.331.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.331-10",
@@ -166,7 +166,7 @@
       "why": "Added in v2.1.331.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.331-11",
@@ -178,7 +178,7 @@
       "why": "Added in v2.1.331.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.331-12",
@@ -190,7 +190,7 @@
       "why": "Added in v2.1.331.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.331-14",
@@ -202,7 +202,7 @@
       "why": "Added in v2.1.331.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
       "tipId": null,
-      "score": 31
+      "score": 29
     }
   ]
 }
