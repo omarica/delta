@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:47:06.674Z",
+  "generated": "2026-12-05T15:34:27.254Z",
   "window_days": 7,
   "items": [
     {
@@ -11,21 +11,21 @@
       "action": null,
       "why": "1121 points, 376 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50698797",
-      "score": 68
+      "score": 67
     },
     {
-      "id": "hn-50676390",
+      "id": "hn-50713581",
       "kind": "news",
       "tool": "Community",
-      "date": "2026-11-28T10:37:40Z",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "date": "2026-12-01T11:29:50Z",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "action": null,
-      "why": "998 points, 399 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50676390",
-      "score": 66
+      "why": "235 points, 102 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50713581",
+      "score": 60
     },
     {
-      "id": "cc-2.1.336-11",
+      "id": "cc-2.1.336-16",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-03T20:16:11Z",
@@ -34,10 +34,10 @@
       "why": "Parallel subagents and lifecycle hooks, the same shape as Claude Code's.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
       "tipId": "codex-multi-agent",
-      "score": 61
+      "score": 59
     },
     {
-      "id": "cc-2.1.335-17",
+      "id": "cc-2.1.335-22",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-03T00:17:36Z",
@@ -46,7 +46,7 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
       "tipId": "mods",
-      "score": 60
+      "score": 58
     },
     {
       "id": "rel-openai/codex-rust-v0.174.0",
@@ -57,23 +57,12 @@
       "action": null,
       "why": "Browse local and connected Cloud tasks together in the Agent Command Center. With `features.tui_workspace` enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. · Review `/diff` beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-      "score": 59
+      "score": 57
     }
   ],
   "more": [
     {
-      "id": "hn-50713581",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-01T11:29:50Z",
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "action": null,
-      "why": "233 points, 102 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50713581",
-      "score": 60
-    },
-    {
-      "id": "cc-2.1.335-20",
+      "id": "cc-2.1.335-25",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-03T00:17:36Z",
@@ -82,10 +71,10 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
       "tipId": "mods",
-      "score": 60
+      "score": 58
     },
     {
-      "id": "cc-2.1.333-37",
+      "id": "cc-2.1.333-42",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-11-30T22:30:49Z",
@@ -94,10 +83,10 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "tipId": "mods",
-      "score": 56
+      "score": 54
     },
     {
-      "id": "cc-2.1.333-41",
+      "id": "cc-2.1.333-46",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-11-30T22:30:49Z",
@@ -106,10 +95,10 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "tipId": "mods",
-      "score": 56
+      "score": 54
     },
     {
-      "id": "cc-2.1.333-53",
+      "id": "cc-2.1.333-58",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-11-30T22:30:49Z",
@@ -118,10 +107,10 @@
       "why": "Keeps the useful part of a long session. Heavy /clear users usually lose context they wanted.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "tipId": "rewind",
-      "score": 56
+      "score": 54
     },
     {
-      "id": "cc-2.1.333-56",
+      "id": "cc-2.1.333-61",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-11-30T22:30:49Z",
@@ -130,10 +119,10 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "tipId": "mods",
-      "score": 56
+      "score": 54
     },
     {
-      "id": "cc-2.1.333-62",
+      "id": "cc-2.1.333-67",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-11-30T22:30:49Z",
@@ -142,10 +131,10 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "tipId": "mods",
-      "score": 56
+      "score": 54
     },
     {
-      "id": "cc-2.1.333-67",
+      "id": "cc-2.1.333-72",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-11-30T22:30:49Z",
@@ -154,10 +143,10 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "tipId": "mods",
-      "score": 56
+      "score": 54
     },
     {
-      "id": "cc-2.1.333-73",
+      "id": "cc-2.1.333-78",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-11-30T22:30:49Z",
@@ -166,10 +155,10 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "tipId": "mods",
-      "score": 56
+      "score": 54
     },
     {
-      "id": "cc-2.1.333-74",
+      "id": "cc-2.1.333-79",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-11-30T22:30:49Z",
@@ -178,10 +167,34 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "tipId": "mods",
-      "score": 56
+      "score": 54
     },
     {
-      "id": "cc-2.1.335-21",
+      "id": "cc-2.1.337-0",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-04T19:25:32Z",
+      "title": "`overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown",
+      "action": "Try: Ask Claude: \"use the plugin-authoring skill to make a mod that ...\"",
+      "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "tipId": "mods",
+      "score": 53
+    },
+    {
+      "id": "cc-2.1.337-2",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-04T19:25:32Z",
+      "title": "picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control",
+      "action": "Try: Ask Claude: \"use the plugin-authoring skill to make a mod that ...\"",
+      "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "tipId": "mods",
+      "score": 53
+    },
+    {
+      "id": "cc-2.1.335-26",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-03T00:17:36Z",
@@ -190,19 +203,7 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
       "tipId": "mods",
-      "score": 52
-    },
-    {
-      "id": "cc-2.1.335-24",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-03T00:17:36Z",
-      "title": "`/access` to view the verification programs your claude.ai account is in, such as the Cyber Verification Program",
-      "action": "Try: /access",
-      "why": "Added in v2.1.335.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "tipId": null,
-      "score": 52
+      "score": 50
     }
   ]
 }
