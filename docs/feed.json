@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T20:50:24.109Z",
+  "generated": "2026-12-10T22:34:33.083Z",
   "window_days": 7,
   "items": [
     {
@@ -11,7 +11,7 @@
       "action": null,
       "why": "489 points, 170 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50774578",
-      "score": 67
+      "score": 66
     },
     {
       "id": "hn-50811663",
@@ -20,7 +20,7 @@
       "date": "2026-12-08T17:50:55Z",
       "title": "Copilot Fusion",
       "action": null,
-      "why": "220 points, 127 comments on Hacker News.",
+      "why": "225 points, 129 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50811663",
       "score": 61
     },
@@ -33,10 +33,10 @@
       "action": null,
       "why": "`/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. · Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-      "score": 58
+      "score": 56
     },
     {
-      "id": "cc-2.1.339-7",
+      "id": "cc-2.1.339-17",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-07T21:23:46Z",
@@ -45,48 +45,24 @@
       "why": "Explore a risky refactor or a side question without polluting your main context.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "tipId": "fork",
-      "score": 51
+      "score": 49
     },
     {
-      "id": "cc-2.1.336-27",
+      "id": "cc-2.1.345-7",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-03T20:16:11Z",
-      "title": "`CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until ",
-      "action": "Try: ~/.codex/config.toml → [features] multi_agent = true, hooks = true",
-      "why": "Parallel subagents and lifecycle hooks, the same shape as Claude Code's.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "tipId": "codex-multi-agent",
-      "score": 51
+      "date": "2026-12-10T22:04:55Z",
+      "title": "`model` and `context_window.context_window_size` to what tool, permission and Stop hooks receive",
+      "action": null,
+      "why": "Added in v2.1.345.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "tipId": null,
+      "score": 48
     }
   ],
   "more": [
     {
-      "id": "cc-2.1.335-33",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-03T00:17:36Z",
-      "title": "support for cloud sessions loading the plugins and mods in a repository's `.claude/skills`; a hook that reaches out of its plugin's folder with `../` fails ther",
-      "action": "Try: Ask Claude: \"use the plugin-authoring skill to make a mod that ...\"",
-      "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "tipId": "mods",
-      "score": 49
-    },
-    {
-      "id": "cc-2.1.335-36",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-03T00:17:36Z",
-      "title": "support for mods calling `on()` inside their `session.start` hook, so hooks can be registered based on a fetch or MCP call",
-      "action": "Try: Ask Claude: \"use the plugin-authoring skill to make a mod that ...\"",
-      "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "tipId": "mods",
-      "score": 49
-    },
-    {
-      "id": "cc-2.1.340-3",
+      "id": "cc-2.1.340-13",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-08T22:05:51Z",
@@ -95,10 +71,10 @@
       "why": "Added in v2.1.340.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "tipId": null,
-      "score": 46
+      "score": 44
     },
     {
-      "id": "cc-2.1.337-11",
+      "id": "cc-2.1.337-21",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-04T19:25:32Z",
@@ -107,10 +83,10 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "tipId": "mods",
-      "score": 45
+      "score": 43
     },
     {
-      "id": "cc-2.1.337-13",
+      "id": "cc-2.1.337-23",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-04T19:25:32Z",
@@ -119,45 +95,70 @@
       "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "tipId": "mods",
-      "score": 45
+      "score": 43
     },
     {
-      "id": "cc-2.1.335-37",
+      "id": "cc-2.1.345-0",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-03T00:17:36Z",
-      "title": "`source` and `via` to the `session.stop` mod event, saying who sent the Stop and how it arrived",
-      "action": "Try: Ask Claude: \"use the plugin-authoring skill to make a mod that ...\"",
-      "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "tipId": "mods",
-      "score": 41
-    },
-    {
-      "id": "cc-2.1.335-40",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-03T00:17:36Z",
-      "title": "`/access` to view the verification programs your claude.ai account is in, such as the Cyber Verification Program",
-      "action": "Try: /access",
-      "why": "Added in v2.1.335.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "tipId": null,
-      "score": 41
-    },
-    {
-      "id": "hn-50779417",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-06T00:06:27Z",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "date": "2026-12-10T22:04:55Z",
+      "title": "a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again",
       "action": null,
-      "why": "134 points, 92 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50779417",
-      "score": 39
+      "why": "Added in v2.1.345.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "tipId": null,
+      "score": 40
     },
     {
-      "id": "cc-2.1.337-12",
+      "id": "cc-2.1.345-1",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-10T22:04:55Z",
+      "title": "Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude C",
+      "action": null,
+      "why": "Added in v2.1.345.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "tipId": null,
+      "score": 40
+    },
+    {
+      "id": "cc-2.1.345-2",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-10T22:04:55Z",
+      "title": "a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`",
+      "action": null,
+      "why": "Added in v2.1.345.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "tipId": null,
+      "score": 40
+    },
+    {
+      "id": "cc-2.1.345-3",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-10T22:04:55Z",
+      "title": "automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5",
+      "action": null,
+      "why": "Added in v2.1.345.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "tipId": null,
+      "score": 40
+    },
+    {
+      "id": "cc-2.1.345-9",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-10T22:04:55Z",
+      "title": "warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have `[1m]`",
+      "action": null,
+      "why": "Added in v2.1.345.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "tipId": null,
+      "score": 40
+    },
+    {
+      "id": "cc-2.1.337-22",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-04T19:25:32Z",
@@ -166,10 +167,10 @@
       "why": "Added in v2.1.337.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "tipId": null,
-      "score": 38
+      "score": 36
     },
     {
-      "id": "cc-2.1.337-14",
+      "id": "cc-2.1.337-24",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-04T19:25:32Z",
@@ -178,10 +179,10 @@
       "why": "Added in v2.1.337.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "tipId": null,
-      "score": 38
+      "score": 36
     },
     {
-      "id": "cc-2.1.337-15",
+      "id": "cc-2.1.337-25",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-04T19:25:32Z",
@@ -190,19 +191,18 @@
       "why": "Added in v2.1.337.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "tipId": null,
-      "score": 38
+      "score": 36
     },
     {
-      "id": "cc-2.1.339-4",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-07T21:23:46Z",
-      "title": "Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry",
+      "id": "hn-50830140",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-09T22:38:06Z",
+      "title": "Google AI Ultra plan in eligible coding agents",
       "action": null,
-      "why": "Added in v2.1.339.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "tipId": null,
-      "score": 36
+      "why": "94 points, 102 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50830140",
+      "score": 35
     }
   ]
 }
