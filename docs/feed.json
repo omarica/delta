@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-10T22:34:33.083Z",
+  "generated": "2026-12-11T23:23:55.782Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "hn-50847550",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-11T01:58:35Z",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "action": null,
+      "why": "514 points, 280 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50847550",
+      "score": 71
+    },
     {
       "id": "hn-50774578",
       "kind": "news",
@@ -9,34 +20,35 @@
       "date": "2026-12-05T15:38:36Z",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "action": null,
-      "why": "489 points, 170 comments on Hacker News.",
+      "why": "489 points, 171 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50774578",
-      "score": 66
+      "score": 65
     },
     {
-      "id": "hn-50811663",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-08T17:50:55Z",
-      "title": "Copilot Fusion",
-      "action": null,
-      "why": "225 points, 129 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50811663",
-      "score": 61
-    },
-    {
-      "id": "rel-openai/codex-rust-v0.175.0",
+      "id": "rel-openai/codex-rust-v0.177.1",
       "kind": "new",
       "tool": "Codex",
-      "date": "2026-12-09T01:53:45Z",
-      "title": "Codex 0.175.0: Run Cloud tasks from scripts with `codex exec --cloud`, resume existing Cloud threads, and stream results as JSON.",
+      "date": "2026-12-11T05:52:49Z",
+      "title": "Codex 0.177.1: new release",
       "action": null,
-      "why": "`/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. · Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals.",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-      "score": 56
+      "why": "See release notes.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "score": 54
     },
     {
-      "id": "cc-2.1.339-17",
+      "id": "cc-2.1.346-1",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-11T19:54:56Z",
+      "title": "a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next",
+      "action": null,
+      "why": "Added in v2.1.346.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "tipId": null,
+      "score": 48
+    },
+    {
+      "id": "cc-2.1.339-22",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-07T21:23:46Z",
@@ -45,10 +57,23 @@
       "why": "Explore a risky refactor or a side question without polluting your main context.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "tipId": "fork",
-      "score": 49
+      "score": 47
+    }
+  ],
+  "more": [
+    {
+      "id": "hn-50811663",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-08T17:50:55Z",
+      "title": "Copilot Fusion",
+      "action": null,
+      "why": "226 points, 129 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50811663",
+      "score": 61
     },
     {
-      "id": "cc-2.1.345-7",
+      "id": "cc-2.1.345-12",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-10T22:04:55Z",
@@ -57,12 +82,10 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 48
-    }
-  ],
-  "more": [
+      "score": 46
+    },
     {
-      "id": "cc-2.1.340-13",
+      "id": "cc-2.1.340-18",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-08T22:05:51Z",
@@ -71,34 +94,22 @@
       "why": "Added in v2.1.340.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "tipId": null,
-      "score": 44
+      "score": 42
     },
     {
-      "id": "cc-2.1.337-21",
+      "id": "cc-2.1.346-0",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-04T19:25:32Z",
-      "title": "`overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown",
-      "action": "Try: Ask Claude: \"use the plugin-authoring skill to make a mod that ...\"",
-      "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "tipId": "mods",
-      "score": 43
+      "date": "2026-12-11T19:54:56Z",
+      "title": "`sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+      "action": null,
+      "why": "Added in v2.1.346.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "tipId": null,
+      "score": 40
     },
     {
-      "id": "cc-2.1.337-23",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-04T19:25:32Z",
-      "title": "picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control",
-      "action": "Try: Ask Claude: \"use the plugin-authoring skill to make a mod that ...\"",
-      "why": "Customize Claude Code itself: status bands, tool-call guards, auto-handoff.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "tipId": "mods",
-      "score": 43
-    },
-    {
-      "id": "cc-2.1.345-0",
+      "id": "cc-2.1.345-5",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-10T22:04:55Z",
@@ -107,10 +118,10 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 40
+      "score": 38
     },
     {
-      "id": "cc-2.1.345-1",
+      "id": "cc-2.1.345-6",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-10T22:04:55Z",
@@ -119,10 +130,10 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 40
+      "score": 38
     },
     {
-      "id": "cc-2.1.345-2",
+      "id": "cc-2.1.345-7",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-10T22:04:55Z",
@@ -131,10 +142,10 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 40
+      "score": 38
     },
     {
-      "id": "cc-2.1.345-3",
+      "id": "cc-2.1.345-8",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-10T22:04:55Z",
@@ -143,10 +154,10 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 40
+      "score": 38
     },
     {
-      "id": "cc-2.1.345-9",
+      "id": "cc-2.1.345-14",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-10T22:04:55Z",
@@ -155,43 +166,7 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 40
-    },
-    {
-      "id": "cc-2.1.337-22",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-04T19:25:32Z",
-      "title": "`/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away",
-      "action": null,
-      "why": "Added in v2.1.337.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "tipId": null,
-      "score": 36
-    },
-    {
-      "id": "cc-2.1.337-24",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-04T19:25:32Z",
-      "title": "`built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer",
-      "action": null,
-      "why": "Added in v2.1.337.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "tipId": null,
-      "score": 36
-    },
-    {
-      "id": "cc-2.1.337-25",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-04T19:25:32Z",
-      "title": "\"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; `background: false` in its frontmatter k",
-      "action": null,
-      "why": "Added in v2.1.337.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "tipId": null,
-      "score": 36
+      "score": 38
     },
     {
       "id": "hn-50830140",
@@ -200,9 +175,33 @@
       "date": "2026-12-09T22:38:06Z",
       "title": "Google AI Ultra plan in eligible coding agents",
       "action": null,
-      "why": "94 points, 102 comments on Hacker News.",
+      "why": "94 points, 107 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50830140",
-      "score": 35
+      "score": 34
+    },
+    {
+      "id": "cc-2.1.339-19",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-07T21:23:46Z",
+      "title": "Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry",
+      "action": null,
+      "why": "Added in v2.1.339.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "tipId": null,
+      "score": 32
+    },
+    {
+      "id": "cc-2.1.339-20",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-07T21:23:46Z",
+      "title": "a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or contin",
+      "action": null,
+      "why": "Added in v2.1.339.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "tipId": null,
+      "score": 32
     }
   ]
 }
