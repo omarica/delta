@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T22:04:32.760Z",
+  "generated": "2026-12-13T21:28:02.135Z",
   "window_days": 7,
   "items": [
     {
@@ -9,9 +9,9 @@
       "date": "2026-12-11T01:58:35Z",
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "action": null,
-      "why": "532 points, 292 comments on Hacker News.",
+      "why": "540 points, 297 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50847550",
-      "score": 70
+      "score": 69
     },
     {
       "id": "hn-50811663",
@@ -22,7 +22,7 @@
       "action": null,
       "why": "226 points, 129 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50811663",
-      "score": 60
+      "score": 59
     },
     {
       "id": "rel-openai/codex-rust-v0.177.4",
@@ -33,7 +33,7 @@
       "action": null,
       "why": "See release notes.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "score": 55
+      "score": 53
     },
     {
       "id": "cc-2.1.346-1",
@@ -45,7 +45,7 @@
       "why": "Added in v2.1.346.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "tipId": null,
-      "score": 46
+      "score": 44
     },
     {
       "id": "cc-2.1.339-22",
@@ -57,7 +57,7 @@
       "why": "Explore a risky refactor or a side question without polluting your main context.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "tipId": "fork",
-      "score": 45
+      "score": 43
     }
   ],
   "more": [
@@ -71,7 +71,7 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 44
+      "score": 42
     },
     {
       "id": "cc-2.1.340-18",
@@ -83,7 +83,18 @@
       "why": "Added in v2.1.340.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "tipId": null,
-      "score": 40
+      "score": 38
+    },
+    {
+      "id": "hn-50859956",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-11T22:04:24Z",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "action": null,
+      "why": "103 points, 140 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "score": 38
     },
     {
       "id": "cc-2.1.346-0",
@@ -95,7 +106,7 @@
       "why": "Added in v2.1.346.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "tipId": null,
-      "score": 38
+      "score": 36
     },
     {
       "id": "cc-2.1.345-5",
@@ -107,7 +118,7 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.345-6",
@@ -119,7 +130,7 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.345-7",
@@ -131,7 +142,7 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.345-8",
@@ -143,7 +154,7 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.345-14",
@@ -155,7 +166,7 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "hn-50830140",
@@ -166,18 +177,7 @@
       "action": null,
       "why": "95 points, 107 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50830140",
-      "score": 33
-    },
-    {
-      "id": "hn-50859956",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-11T22:04:24Z",
-      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-      "action": null,
-      "why": "74 points, 97 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50859956",
-      "score": 30
+      "score": 32
     },
     {
       "id": "cc-2.1.339-19",
@@ -189,7 +189,7 @@
       "why": "Added in v2.1.339.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "tipId": null,
-      "score": 30
+      "score": 28
     },
     {
       "id": "cc-2.1.339-20",
@@ -201,7 +201,7 @@
       "why": "Added in v2.1.339.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "tipId": null,
-      "score": 30
+      "score": 28
     }
   ]
 }
