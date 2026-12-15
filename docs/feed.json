@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-13T21:28:02.135Z",
+  "generated": "2026-12-15T01:30:59.051Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "cc-2.1.347-0",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "`/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps",
+      "action": "Try: /code-review high",
+      "why": "A second pair of eyes before you commit; runs as a background subagent.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": "code-review",
+      "score": 70
+    },
     {
       "id": "hn-50847550",
       "kind": "news",
@@ -9,9 +21,21 @@
       "date": "2026-12-11T01:58:35Z",
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "action": null,
-      "why": "540 points, 297 comments on Hacker News.",
+      "why": "542 points, 298 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50847550",
-      "score": 69
+      "score": 68
+    },
+    {
+      "id": "cc-2.1.347-7",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_",
+      "action": "Try: ~/.codex/config.toml → [features] multi_agent = true, hooks = true",
+      "why": "Parallel subagents and lifecycle hooks, the same shape as Claude Code's.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": "codex-multi-agent",
+      "score": 63
     },
     {
       "id": "hn-50811663",
@@ -22,7 +46,7 @@
       "action": null,
       "why": "226 points, 129 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50811663",
-      "score": 59
+      "score": 57
     },
     {
       "id": "rel-openai/codex-rust-v0.177.4",
@@ -33,10 +57,48 @@
       "action": null,
       "why": "See release notes.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "score": 53
+      "score": 51
+    }
+  ],
+  "more": [
+    {
+      "id": "cc-2.1.347-4",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "`/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop",
+      "action": "Try: /desktop",
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 55
     },
     {
-      "id": "cc-2.1.346-1",
+      "id": "cc-2.1.347-11",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets",
+      "action": null,
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 48
+    },
+    {
+      "id": "cc-2.1.347-12",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked",
+      "action": null,
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 48
+    },
+    {
+      "id": "cc-2.1.346-14",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-11T19:54:56Z",
@@ -45,24 +107,10 @@
       "why": "Added in v2.1.346.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "tipId": null,
-      "score": 44
+      "score": 42
     },
     {
-      "id": "cc-2.1.339-22",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-07T21:23:46Z",
-      "title": "Remote Control, `/background` and `/fork` to Code Mode",
-      "action": "Try: /fork   (then keep working while the copy runs a side task)",
-      "why": "Explore a risky refactor or a side question without polluting your main context.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "tipId": "fork",
-      "score": 43
-    }
-  ],
-  "more": [
-    {
-      "id": "cc-2.1.345-12",
+      "id": "cc-2.1.345-25",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-10T22:04:55Z",
@@ -71,19 +119,67 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 42
+      "score": 40
     },
     {
-      "id": "cc-2.1.340-18",
+      "id": "cc-2.1.347-1",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-08T22:05:51Z",
-      "title": "warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `c",
       "action": null,
-      "why": "Added in v2.1.340.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 38
+      "score": 40
+    },
+    {
+      "id": "cc-2.1.347-2",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)",
+      "action": null,
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 40
+    },
+    {
+      "id": "cc-2.1.347-3",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners",
+      "action": null,
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 40
+    },
+    {
+      "id": "cc-2.1.347-8",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`",
+      "action": null,
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 40
+    },
+    {
+      "id": "cc-2.1.347-10",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "search to Claude's Artifact tool, so that it can find your artifacts by title",
+      "action": null,
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 40
     },
     {
       "id": "hn-50859956",
@@ -92,116 +188,21 @@
       "date": "2026-12-11T22:04:24Z",
       "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
       "action": null,
-      "why": "103 points, 140 comments on Hacker News.",
+      "why": "107 points, 141 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50859956",
       "score": 38
     },
     {
-      "id": "cc-2.1.346-0",
+      "id": "cc-2.1.340-31",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-11T19:54:56Z",
-      "title": "`sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+      "date": "2026-12-08T22:05:51Z",
+      "title": "warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript",
       "action": null,
-      "why": "Added in v2.1.346.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "why": "Added in v2.1.340.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "tipId": null,
       "score": 36
-    },
-    {
-      "id": "cc-2.1.345-5",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-10T22:04:55Z",
-      "title": "a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again",
-      "action": null,
-      "why": "Added in v2.1.345.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "tipId": null,
-      "score": 34
-    },
-    {
-      "id": "cc-2.1.345-6",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-10T22:04:55Z",
-      "title": "Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude C",
-      "action": null,
-      "why": "Added in v2.1.345.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "tipId": null,
-      "score": 34
-    },
-    {
-      "id": "cc-2.1.345-7",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-10T22:04:55Z",
-      "title": "a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`",
-      "action": null,
-      "why": "Added in v2.1.345.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "tipId": null,
-      "score": 34
-    },
-    {
-      "id": "cc-2.1.345-8",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-10T22:04:55Z",
-      "title": "automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5",
-      "action": null,
-      "why": "Added in v2.1.345.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "tipId": null,
-      "score": 34
-    },
-    {
-      "id": "cc-2.1.345-14",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-10T22:04:55Z",
-      "title": "warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have `[1m]`",
-      "action": null,
-      "why": "Added in v2.1.345.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "tipId": null,
-      "score": 34
-    },
-    {
-      "id": "hn-50830140",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-09T22:38:06Z",
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "action": null,
-      "why": "95 points, 107 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50830140",
-      "score": 32
-    },
-    {
-      "id": "cc-2.1.339-19",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-07T21:23:46Z",
-      "title": "Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry",
-      "action": null,
-      "why": "Added in v2.1.339.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "tipId": null,
-      "score": 28
-    },
-    {
-      "id": "cc-2.1.339-20",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-07T21:23:46Z",
-      "title": "a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or contin",
-      "action": null,
-      "why": "Added in v2.1.339.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "tipId": null,
-      "score": 28
     }
   ]
 }
