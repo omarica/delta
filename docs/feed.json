@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-16T02:17:48.325Z",
+  "generated": "2026-12-16T17:10:44.146Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "hn-50847550",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-11T01:58:35Z",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "action": null,
+      "why": "545 points, 298 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50847550",
+      "score": 66
+    },
     {
       "id": "cc-2.1.347-5",
       "kind": "new",
@@ -12,18 +23,7 @@
       "why": "A second pair of eyes before you commit; runs as a background subagent.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": "code-review",
-      "score": 67
-    },
-    {
-      "id": "hn-50847550",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-11T01:58:35Z",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "action": null,
-      "why": "545 points, 298 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50847550",
-      "score": 67
+      "score": 66
     },
     {
       "id": "cc-2.1.347-12",
@@ -35,7 +35,7 @@
       "why": "Parallel subagents and lifecycle hooks, the same shape as Claude Code's.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": "codex-multi-agent",
-      "score": 60
+      "score": 59
     },
     {
       "id": "rel-openai/codex-rust-v0.178.0",
@@ -46,7 +46,7 @@
       "action": null,
       "why": "In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. · Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-      "score": 60
+      "score": 58
     },
     {
       "id": "hn-50906936",
@@ -55,9 +55,9 @@
       "date": "2026-12-15T16:30:49Z",
       "title": "ChatGPT: Chat, Work and Codex now share usage limits",
       "action": null,
-      "why": "144 points, 100 comments on Hacker News.",
+      "why": "155 points, 108 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50906936",
-      "score": 45
+      "score": 47
     }
   ],
   "more": [
@@ -71,7 +71,7 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 52
+      "score": 51
     },
     {
       "id": "cc-2.1.348-0",
@@ -83,7 +83,7 @@
       "why": "Added in v2.1.348.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
       "tipId": null,
-      "score": 47
+      "score": 46
     },
     {
       "id": "cc-2.1.347-16",
@@ -95,7 +95,7 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 45
+      "score": 44
     },
     {
       "id": "cc-2.1.347-17",
@@ -107,7 +107,18 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 45
+      "score": 44
+    },
+    {
+      "id": "hn-50899739",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-15T01:24:02Z",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "action": null,
+      "why": "131 points, 64 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50899739",
+      "score": 39
     },
     {
       "id": "cc-2.1.348-1",
@@ -119,7 +130,7 @@
       "why": "Added in v2.1.348.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
       "tipId": null,
-      "score": 39
+      "score": 38
     },
     {
       "id": "cc-2.1.348-2",
@@ -131,7 +142,7 @@
       "why": "Added in v2.1.348.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
       "tipId": null,
-      "score": 39
+      "score": 38
     },
     {
       "id": "cc-2.1.346-19",
@@ -143,18 +154,18 @@
       "why": "Added in v2.1.346.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "tipId": null,
-      "score": 39
+      "score": 38
     },
     {
-      "id": "hn-50899739",
+      "id": "hn-50859956",
       "kind": "news",
       "tool": "Community",
-      "date": "2026-12-15T01:24:02Z",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "date": "2026-12-11T22:04:24Z",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
       "action": null,
-      "why": "126 points, 61 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50899739",
-      "score": 38
+      "why": "110 points, 142 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "score": 37
     },
     {
       "id": "cc-2.1.345-30",
@@ -166,7 +177,7 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 38
+      "score": 36
     },
     {
       "id": "cc-2.1.347-6",
@@ -178,7 +189,7 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 37
+      "score": 36
     },
     {
       "id": "cc-2.1.347-7",
@@ -190,19 +201,7 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 37
-    },
-    {
-      "id": "cc-2.1.347-8",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners",
-      "action": null,
-      "why": "Added in v2.1.347.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tipId": null,
-      "score": 37
+      "score": 36
     }
   ]
 }
