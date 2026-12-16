@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-15T01:30:59.051Z",
+  "generated": "2026-12-16T02:17:48.325Z",
   "window_days": 7,
   "items": [
     {
-      "id": "cc-2.1.347-0",
+      "id": "cc-2.1.347-5",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -12,7 +12,7 @@
       "why": "A second pair of eyes before you commit; runs as a background subagent.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": "code-review",
-      "score": 70
+      "score": 67
     },
     {
       "id": "hn-50847550",
@@ -21,12 +21,12 @@
       "date": "2026-12-11T01:58:35Z",
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
       "action": null,
-      "why": "542 points, 298 comments on Hacker News.",
+      "why": "545 points, 298 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50847550",
-      "score": 68
+      "score": 67
     },
     {
-      "id": "cc-2.1.347-7",
+      "id": "cc-2.1.347-12",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -35,34 +35,34 @@
       "why": "Parallel subagents and lifecycle hooks, the same shape as Claude Code's.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": "codex-multi-agent",
-      "score": 63
+      "score": 60
     },
     {
-      "id": "hn-50811663",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-08T17:50:55Z",
-      "title": "Copilot Fusion",
-      "action": null,
-      "why": "226 points, 129 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50811663",
-      "score": 57
-    },
-    {
-      "id": "rel-openai/codex-rust-v0.177.4",
+      "id": "rel-openai/codex-rust-v0.178.0",
       "kind": "new",
       "tool": "Codex",
-      "date": "2026-12-12T21:59:07Z",
-      "title": "Codex 0.177.4: new release",
+      "date": "2026-12-15T22:13:51Z",
+      "title": "Codex 0.178.0: New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing you",
       "action": null,
-      "why": "See release notes.",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "score": 51
+      "why": "In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. · Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "score": 60
+    },
+    {
+      "id": "hn-50906936",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-15T16:30:49Z",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "action": null,
+      "why": "144 points, 100 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50906936",
+      "score": 45
     }
   ],
   "more": [
     {
-      "id": "cc-2.1.347-4",
+      "id": "cc-2.1.347-9",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -71,10 +71,22 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 55
+      "score": 52
     },
     {
-      "id": "cc-2.1.347-11",
+      "id": "cc-2.1.348-0",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-15T20:07:02Z",
+      "title": "`attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image",
+      "action": null,
+      "why": "Added in v2.1.348.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "tipId": null,
+      "score": 47
+    },
+    {
+      "id": "cc-2.1.347-16",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -83,10 +95,10 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 48
+      "score": 45
     },
     {
-      "id": "cc-2.1.347-12",
+      "id": "cc-2.1.347-17",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -95,10 +107,34 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 48
+      "score": 45
     },
     {
-      "id": "cc-2.1.346-14",
+      "id": "cc-2.1.348-1",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-15T20:07:02Z",
+      "title": "keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
+      "action": null,
+      "why": "Added in v2.1.348.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "tipId": null,
+      "score": 39
+    },
+    {
+      "id": "cc-2.1.348-2",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-15T20:07:02Z",
+      "title": "`CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting",
+      "action": null,
+      "why": "Added in v2.1.348.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "tipId": null,
+      "score": 39
+    },
+    {
+      "id": "cc-2.1.346-19",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-11T19:54:56Z",
@@ -107,10 +143,21 @@
       "why": "Added in v2.1.346.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "tipId": null,
-      "score": 42
+      "score": 39
     },
     {
-      "id": "cc-2.1.345-25",
+      "id": "hn-50899739",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-15T01:24:02Z",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "action": null,
+      "why": "126 points, 61 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50899739",
+      "score": 38
+    },
+    {
+      "id": "cc-2.1.345-30",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-10T22:04:55Z",
@@ -119,10 +166,10 @@
       "why": "Added in v2.1.345.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tipId": null,
-      "score": 40
+      "score": 38
     },
     {
-      "id": "cc-2.1.347-1",
+      "id": "cc-2.1.347-6",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -131,10 +178,10 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 40
+      "score": 37
     },
     {
-      "id": "cc-2.1.347-2",
+      "id": "cc-2.1.347-7",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -143,10 +190,10 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 40
+      "score": 37
     },
     {
-      "id": "cc-2.1.347-3",
+      "id": "cc-2.1.347-8",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -155,54 +202,7 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 40
-    },
-    {
-      "id": "cc-2.1.347-8",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status`",
-      "action": null,
-      "why": "Added in v2.1.347.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tipId": null,
-      "score": 40
-    },
-    {
-      "id": "cc-2.1.347-10",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "search to Claude's Artifact tool, so that it can find your artifacts by title",
-      "action": null,
-      "why": "Added in v2.1.347.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tipId": null,
-      "score": 40
-    },
-    {
-      "id": "hn-50859956",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-11T22:04:24Z",
-      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-      "action": null,
-      "why": "107 points, 141 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50859956",
-      "score": 38
-    },
-    {
-      "id": "cc-2.1.340-31",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-08T22:05:51Z",
-      "title": "warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript",
-      "action": null,
-      "why": "Added in v2.1.340.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-      "tipId": null,
-      "score": 36
+      "score": 37
     }
   ]
 }
