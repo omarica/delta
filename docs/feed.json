@@ -1,20 +1,9 @@
 {
-  "generated": "2026-12-17T12:58:38.702Z",
+  "generated": "2026-12-18T12:38:53.832Z",
   "window_days": 7,
   "items": [
     {
-      "id": "hn-50847550",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-11T01:58:35Z",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "action": null,
-      "why": "545 points, 298 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50847550",
-      "score": 66
-    },
-    {
-      "id": "cc-2.1.347-9",
+      "id": "cc-2.1.347-19",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -23,10 +12,21 @@
       "why": "A second pair of eyes before you commit; runs as a background subagent.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": "code-review",
-      "score": 65
+      "score": 63
     },
     {
-      "id": "cc-2.1.347-16",
+      "id": "rel-openai/codex-rust-v0.179.0",
+      "kind": "new",
+      "tool": "Codex",
+      "date": "2026-12-17T22:51:58Z",
+      "title": "Codex 0.179.0: Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft.",
+      "action": null,
+      "why": "Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. · Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "score": 59
+    },
+    {
+      "id": "cc-2.1.347-26",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -35,18 +35,7 @@
       "why": "Parallel subagents and lifecycle hooks, the same shape as Claude Code's.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": "codex-multi-agent",
-      "score": 58
-    },
-    {
-      "id": "rel-openai/codex-rust-v0.178.0",
-      "kind": "new",
-      "tool": "Codex",
-      "date": "2026-12-15T22:13:51Z",
-      "title": "Codex 0.178.0: New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing you",
-      "action": null,
-      "why": "In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. · Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins.",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-      "score": 57
+      "score": 56
     },
     {
       "id": "hn-50906936",
@@ -55,107 +44,9 @@
       "date": "2026-12-15T16:30:49Z",
       "title": "ChatGPT: Chat, Work and Codex now share usage limits",
       "action": null,
-      "why": "159 points, 109 comments on Hacker News.",
+      "why": "160 points, 109 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50906936",
-      "score": 47
-    }
-  ],
-  "more": [
-    {
-      "id": "cc-2.1.347-13",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "`/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop",
-      "action": "Try: /desktop",
-      "why": "Added in v2.1.347.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tipId": null,
-      "score": 50
-    },
-    {
-      "id": "cc-2.1.349-0",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-16T18:15:07Z",
-      "title": "subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/an",
-      "action": null,
-      "why": "Added in v2.1.349.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "tipId": null,
       "score": 46
-    },
-    {
-      "id": "cc-2.1.349-1",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-16T18:15:07Z",
-      "title": "Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plug",
-      "action": null,
-      "why": "Added in v2.1.349.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "tipId": null,
-      "score": 46
-    },
-    {
-      "id": "cc-2.1.349-2",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-16T18:15:07Z",
-      "title": "a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call",
-      "action": null,
-      "why": "Added in v2.1.349.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "tipId": null,
-      "score": 46
-    },
-    {
-      "id": "cc-2.1.348-4",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-15T20:07:02Z",
-      "title": "`attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image",
-      "action": null,
-      "why": "Added in v2.1.348.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "tipId": null,
-      "score": 45
-    },
-    {
-      "id": "cc-2.1.347-20",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets",
-      "action": null,
-      "why": "Added in v2.1.347.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tipId": null,
-      "score": 43
-    },
-    {
-      "id": "cc-2.1.347-21",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked",
-      "action": null,
-      "why": "Added in v2.1.347.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tipId": null,
-      "score": 43
-    },
-    {
-      "id": "cc-2.1.349-3",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-16T18:15:07Z",
-      "title": "`CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the results",
-      "action": null,
-      "why": "Added in v2.1.349.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "tipId": null,
-      "score": 38
     },
     {
       "id": "hn-50899739",
@@ -164,45 +55,155 @@
       "date": "2026-12-15T01:24:02Z",
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "action": null,
-      "why": "132 points, 64 comments on Hacker News.",
+      "why": "133 points, 65 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50899739",
+      "score": 37
+    }
+  ],
+  "more": [
+    {
+      "id": "cc-2.1.352-0",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-17T18:35:15Z",
+      "title": "`/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own",
+      "action": "Try: /code-review high",
+      "why": "A second pair of eyes before you commit; runs as a background subagent.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "tipId": "code-review",
+      "score": 53
+    },
+    {
+      "id": "cc-2.1.347-23",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "`/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop",
+      "action": "Try: /desktop",
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 48
+    },
+    {
+      "id": "cc-2.1.352-1",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-17T18:35:15Z",
+      "title": "support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
+      "action": null,
+      "why": "Added in v2.1.352.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "tipId": null,
+      "score": 46
+    },
+    {
+      "id": "cc-2.1.352-7",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-17T18:35:15Z",
+      "title": "Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL",
+      "action": null,
+      "why": "Added in v2.1.352.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "tipId": null,
+      "score": 46
+    },
+    {
+      "id": "cc-2.1.349-10",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-16T18:15:07Z",
+      "title": "subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/an",
+      "action": null,
+      "why": "Added in v2.1.349.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "tipId": null,
+      "score": 44
+    },
+    {
+      "id": "cc-2.1.349-11",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-16T18:15:07Z",
+      "title": "Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plug",
+      "action": null,
+      "why": "Added in v2.1.349.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "tipId": null,
+      "score": 44
+    },
+    {
+      "id": "cc-2.1.349-12",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-16T18:15:07Z",
+      "title": "a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call",
+      "action": null,
+      "why": "Added in v2.1.349.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "tipId": null,
+      "score": 44
+    },
+    {
+      "id": "cc-2.1.348-14",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-15T20:07:02Z",
+      "title": "`attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image",
+      "action": null,
+      "why": "Added in v2.1.348.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "tipId": null,
+      "score": 43
+    },
+    {
+      "id": "cc-2.1.347-30",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets",
+      "action": null,
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 41
+    },
+    {
+      "id": "cc-2.1.347-31",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked",
+      "action": null,
+      "why": "Added in v2.1.347.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": null,
+      "score": 41
+    },
+    {
+      "id": "cc-2.1.352-3",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-17T18:35:15Z",
+      "title": "tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repo",
+      "action": null,
+      "why": "Added in v2.1.352.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "tipId": null,
       "score": 38
     },
     {
-      "id": "cc-2.1.348-5",
+      "id": "cc-2.1.352-4",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-15T20:07:02Z",
-      "title": "keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
+      "date": "2026-12-17T18:35:15Z",
+      "title": "`sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports",
       "action": null,
-      "why": "Added in v2.1.348.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "why": "Added in v2.1.352.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "tipId": null,
-      "score": 37
-    },
-    {
-      "id": "cc-2.1.348-6",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-15T20:07:02Z",
-      "title": "`CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting",
-      "action": null,
-      "why": "Added in v2.1.348.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "tipId": null,
-      "score": 37
-    },
-    {
-      "id": "cc-2.1.346-23",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-11T19:54:56Z",
-      "title": "a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next",
-      "action": null,
-      "why": "Added in v2.1.346.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "tipId": null,
-      "score": 37
+      "score": 38
     }
   ]
 }
