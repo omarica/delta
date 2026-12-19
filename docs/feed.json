@@ -1,9 +1,21 @@
 {
-  "generated": "2026-12-18T12:38:53.832Z",
+  "generated": "2026-12-19T11:59:06.956Z",
   "window_days": 7,
   "items": [
     {
-      "id": "cc-2.1.347-19",
+      "id": "cc-2.1.353-5",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-18T20:34:55Z",
+      "title": "retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch",
+      "action": null,
+      "why": "Added in v2.1.353.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "tipId": null,
+      "score": 74
+    },
+    {
+      "id": "cc-2.1.347-27",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -12,7 +24,7 @@
       "why": "A second pair of eyes before you commit; runs as a background subagent.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": "code-review",
-      "score": 63
+      "score": 61
     },
     {
       "id": "rel-openai/codex-rust-v0.179.0",
@@ -23,19 +35,7 @@
       "action": null,
       "why": "Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. · Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
-      "score": 59
-    },
-    {
-      "id": "cc-2.1.347-26",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_",
-      "action": "Try: ~/.codex/config.toml → [features] multi_agent = true, hooks = true",
-      "why": "Parallel subagents and lifecycle hooks, the same shape as Claude Code's.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tipId": "codex-multi-agent",
-      "score": 56
+      "score": 57
     },
     {
       "id": "hn-50906936",
@@ -46,7 +46,7 @@
       "action": null,
       "why": "160 points, 109 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50906936",
-      "score": 46
+      "score": 45
     },
     {
       "id": "hn-50899739",
@@ -55,14 +55,26 @@
       "date": "2026-12-15T01:24:02Z",
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "action": null,
-      "why": "133 points, 65 comments on Hacker News.",
+      "why": "133 points, 66 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50899739",
       "score": 37
     }
   ],
   "more": [
     {
-      "id": "cc-2.1.352-0",
+      "id": "cc-2.1.347-34",
+      "kind": "new",
+      "tool": "Claude Code",
+      "date": "2026-12-14T19:55:28Z",
+      "title": "MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_",
+      "action": "Try: ~/.codex/config.toml → [features] multi_agent = true, hooks = true",
+      "why": "Parallel subagents and lifecycle hooks, the same shape as Claude Code's.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tipId": "codex-multi-agent",
+      "score": 54
+    },
+    {
+      "id": "cc-2.1.352-8",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-17T18:35:15Z",
@@ -71,10 +83,10 @@
       "why": "A second pair of eyes before you commit; runs as a background subagent.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "tipId": "code-review",
-      "score": 53
+      "score": 52
     },
     {
-      "id": "cc-2.1.347-23",
+      "id": "cc-2.1.347-31",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-14T19:55:28Z",
@@ -83,10 +95,10 @@
       "why": "Added in v2.1.347.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "tipId": null,
-      "score": 48
+      "score": 46
     },
     {
-      "id": "cc-2.1.352-1",
+      "id": "cc-2.1.352-9",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-17T18:35:15Z",
@@ -95,10 +107,10 @@
       "why": "Added in v2.1.352.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "tipId": null,
-      "score": 46
+      "score": 45
     },
     {
-      "id": "cc-2.1.352-7",
+      "id": "cc-2.1.352-15",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-17T18:35:15Z",
@@ -107,10 +119,10 @@
       "why": "Added in v2.1.352.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "tipId": null,
-      "score": 46
+      "score": 45
     },
     {
-      "id": "cc-2.1.349-10",
+      "id": "cc-2.1.349-18",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-16T18:15:07Z",
@@ -119,10 +131,10 @@
       "why": "Added in v2.1.349.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
       "tipId": null,
-      "score": 44
+      "score": 43
     },
     {
-      "id": "cc-2.1.349-11",
+      "id": "cc-2.1.349-19",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-16T18:15:07Z",
@@ -131,10 +143,10 @@
       "why": "Added in v2.1.349.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
       "tipId": null,
-      "score": 44
+      "score": 43
     },
     {
-      "id": "cc-2.1.349-12",
+      "id": "cc-2.1.349-20",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-16T18:15:07Z",
@@ -143,10 +155,10 @@
       "why": "Added in v2.1.349.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
       "tipId": null,
-      "score": 44
+      "score": 43
     },
     {
-      "id": "cc-2.1.348-14",
+      "id": "cc-2.1.348-22",
       "kind": "new",
       "tool": "Claude Code",
       "date": "2026-12-15T20:07:02Z",
@@ -155,55 +167,43 @@
       "why": "Added in v2.1.348.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
       "tipId": null,
-      "score": 43
-    },
-    {
-      "id": "cc-2.1.347-30",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "a warning when removing a plugin marketplace or running `claude plugin prune` can't delete a plugin's saved options or secrets",
-      "action": null,
-      "why": "Added in v2.1.347.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tipId": null,
       "score": 41
     },
     {
-      "id": "cc-2.1.347-31",
+      "id": "cc-2.1.353-0",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-14T19:55:28Z",
-      "title": "a warning to `/logout` and `claude auth logout` that names the MCP server logins that could not be revoked",
+      "date": "2026-12-18T20:34:55Z",
+      "title": "`earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
       "action": null,
-      "why": "Added in v2.1.347.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "why": "Added in v2.1.353.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "tipId": null,
-      "score": 41
+      "score": 39
     },
     {
-      "id": "cc-2.1.352-3",
+      "id": "cc-2.1.353-1",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-17T18:35:15Z",
-      "title": "tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repo",
+      "date": "2026-12-18T20:34:55Z",
+      "title": "`ctrl+x d` to deny a blocked site or command and go on to the next prompt",
       "action": null,
-      "why": "Added in v2.1.352.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "why": "Added in v2.1.353.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "tipId": null,
-      "score": 38
+      "score": 39
     },
     {
-      "id": "cc-2.1.352-4",
+      "id": "cc-2.1.353-2",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-17T18:35:15Z",
-      "title": "`sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports",
+      "date": "2026-12-18T20:34:55Z",
+      "title": "image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` t",
       "action": null,
-      "why": "Added in v2.1.352.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "why": "Added in v2.1.353.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "tipId": null,
-      "score": 38
+      "score": 39
     }
   ]
 }
