@@ -1,7 +1,29 @@
 {
-  "generated": "2026-12-23T13:42:05.737Z",
+  "generated": "2026-12-24T13:47:38.388Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "hn-51010756",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-22T18:13:58Z",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "action": null,
+      "why": "532 points, 534 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "score": 70
+    },
+    {
+      "id": "hn-51010557",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-22T18:00:00Z",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "action": null,
+      "why": "353 points, 186 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "score": 70
+    },
     {
       "id": "cc-2.1.354-0",
       "kind": "new",
@@ -12,7 +34,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 71
+      "score": 69
     },
     {
       "id": "cc-2.1.354-1",
@@ -24,29 +46,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 71
-    },
-    {
-      "id": "hn-51002896",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-22T07:21:28Z",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "action": null,
-      "why": "1334 points, 535 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 71
-    },
-    {
-      "id": "hn-51010557",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-22T18:00:00Z",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "action": null,
-      "why": "328 points, 173 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "score": 71
+      "score": 69
     },
     {
       "id": "rel-openai/codex-rust-v0.180.0",
@@ -57,10 +57,43 @@
       "action": null,
       "why": "Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. · Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-      "score": 59
+      "score": 57
     }
   ],
   "more": [
+    {
+      "id": "hn-51002896",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-22T07:21:28Z",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "action": null,
+      "why": "1383 points, 552 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "score": 70
+    },
+    {
+      "id": "hn-51002442",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-22T06:05:14Z",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "action": null,
+      "why": "1756 points, 523 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51002442",
+      "score": 70
+    },
+    {
+      "id": "hn-50992330",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-21T15:50:02Z",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "action": null,
+      "why": "334 points, 101 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50992330",
+      "score": 64
+    },
     {
       "id": "cc-2.1.353-16",
       "kind": "new",
@@ -71,18 +104,7 @@
       "why": "Added in v2.1.353.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "tipId": null,
-      "score": 66
-    },
-    {
-      "id": "hn-50992330",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-21T15:50:02Z",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "action": null,
-      "why": "333 points, 101 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50992330",
-      "score": 65
+      "score": 64
     },
     {
       "id": "cc-2.1.352-19",
@@ -94,7 +116,7 @@
       "why": "A second pair of eyes before you commit; runs as a background subagent.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "tipId": "code-review",
-      "score": 43
+      "score": 41
     },
     {
       "id": "cc-2.1.354-3",
@@ -106,7 +128,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.354-4",
@@ -118,7 +140,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.354-6",
@@ -130,7 +152,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.354-7",
@@ -142,7 +164,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.354-8",
@@ -154,7 +176,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.354-10",
@@ -166,7 +188,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 36
+      "score": 34
     },
     {
       "id": "cc-2.1.352-20",
@@ -177,30 +199,6 @@
       "action": null,
       "why": "Added in v2.1.352.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "tipId": null,
-      "score": 36
-    },
-    {
-      "id": "cc-2.1.352-26",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-17T18:35:15Z",
-      "title": "Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL",
-      "action": null,
-      "why": "Added in v2.1.352.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "tipId": null,
-      "score": 36
-    },
-    {
-      "id": "cc-2.1.349-29",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-16T18:15:07Z",
-      "title": "subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/an",
-      "action": null,
-      "why": "Added in v2.1.349.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
       "tipId": null,
       "score": 34
     }
