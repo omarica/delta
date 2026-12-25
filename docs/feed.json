@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:47:38.388Z",
+  "generated": "2026-12-25T13:40:51.790Z",
   "window_days": 7,
   "items": [
     {
@@ -9,9 +9,9 @@
       "date": "2026-12-22T18:13:58Z",
       "title": "Ask HN: Are you going to stop using Claude at work?",
       "action": null,
-      "why": "532 points, 534 comments on Hacker News.",
+      "why": "534 points, 537 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 70
+      "score": 69
     },
     {
       "id": "hn-51010557",
@@ -20,9 +20,9 @@
       "date": "2026-12-22T18:00:00Z",
       "title": "Anthropic is speedrunning the \"trust\" problem",
       "action": null,
-      "why": "353 points, 186 comments on Hacker News.",
+      "why": "354 points, 186 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51010557",
-      "score": 70
+      "score": 69
     },
     {
       "id": "cc-2.1.354-0",
@@ -34,7 +34,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 69
+      "score": 67
     },
     {
       "id": "cc-2.1.354-1",
@@ -46,7 +46,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 69
+      "score": 67
     },
     {
       "id": "rel-openai/codex-rust-v0.180.0",
@@ -57,7 +57,7 @@
       "action": null,
       "why": "Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. · Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-      "score": 57
+      "score": 55
     }
   ],
   "more": [
@@ -68,9 +68,9 @@
       "date": "2026-12-22T07:21:28Z",
       "title": "Ask HN: Where did you move to from Claude Code",
       "action": null,
-      "why": "1383 points, 552 comments on Hacker News.",
+      "why": "1407 points, 558 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 70
+      "score": 69
     },
     {
       "id": "hn-51002442",
@@ -79,9 +79,9 @@
       "date": "2026-12-22T06:05:14Z",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "action": null,
-      "why": "1756 points, 523 comments on Hacker News.",
+      "why": "1764 points, 524 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51002442",
-      "score": 70
+      "score": 69
     },
     {
       "id": "hn-50992330",
@@ -92,7 +92,7 @@
       "action": null,
       "why": "334 points, 101 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50992330",
-      "score": 64
+      "score": 63
     },
     {
       "id": "cc-2.1.353-16",
@@ -104,19 +104,7 @@
       "why": "Added in v2.1.353.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "tipId": null,
-      "score": 64
-    },
-    {
-      "id": "cc-2.1.352-19",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-17T18:35:15Z",
-      "title": "`/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own",
-      "action": "Try: /code-review high",
-      "why": "A second pair of eyes before you commit; runs as a background subagent.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "tipId": "code-review",
-      "score": 41
+      "score": 62
     },
     {
       "id": "cc-2.1.354-3",
@@ -128,7 +116,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 34
+      "score": 32
     },
     {
       "id": "cc-2.1.354-4",
@@ -140,7 +128,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 34
+      "score": 32
     },
     {
       "id": "cc-2.1.354-6",
@@ -152,7 +140,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 34
+      "score": 32
     },
     {
       "id": "cc-2.1.354-7",
@@ -164,7 +152,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 34
+      "score": 32
     },
     {
       "id": "cc-2.1.354-8",
@@ -176,7 +164,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 34
+      "score": 32
     },
     {
       "id": "cc-2.1.354-10",
@@ -188,19 +176,30 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 34
+      "score": 32
     },
     {
-      "id": "cc-2.1.352-20",
+      "id": "hn-50967147",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-19T16:58:16Z",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "action": null,
+      "why": "117 points, 34 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=50967147",
+      "score": 30
+    },
+    {
+      "id": "cc-2.1.353-11",
       "kind": "new",
       "tool": "Claude Code",
-      "date": "2026-12-17T18:35:15Z",
-      "title": "support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
+      "date": "2026-12-18T20:34:55Z",
+      "title": "`earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
       "action": null,
-      "why": "Added in v2.1.352.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "why": "Added in v2.1.353.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "tipId": null,
-      "score": 34
+      "score": 27
     }
   ]
 }
