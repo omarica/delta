@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T12:57:36.922Z",
+  "generated": "2026-12-27T13:08:48.611Z",
   "window_days": 7,
   "items": [
     {
@@ -11,7 +11,7 @@
       "action": null,
       "why": "537 points, 539 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 68
+      "score": 67
     },
     {
       "id": "hn-51010557",
@@ -20,9 +20,9 @@
       "date": "2026-12-22T18:00:00Z",
       "title": "Anthropic is speedrunning the \"trust\" problem",
       "action": null,
-      "why": "355 points, 186 comments on Hacker News.",
+      "why": "355 points, 185 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51010557",
-      "score": 68
+      "score": 67
     },
     {
       "id": "cc-2.1.354-0",
@@ -34,7 +34,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 66
+      "score": 64
     },
     {
       "id": "cc-2.1.354-1",
@@ -46,7 +46,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 66
+      "score": 64
     },
     {
       "id": "rel-openai/codex-rust-v0.180.0",
@@ -57,7 +57,7 @@
       "action": null,
       "why": "Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. · Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-      "score": 53
+      "score": 51
     }
   ],
   "more": [
@@ -68,9 +68,9 @@
       "date": "2026-12-22T07:21:28Z",
       "title": "Ask HN: Where did you move to from Claude Code",
       "action": null,
-      "why": "1409 points, 562 comments on Hacker News.",
+      "why": "1414 points, 562 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 68
+      "score": 67
     },
     {
       "id": "hn-51002442",
@@ -79,9 +79,9 @@
       "date": "2026-12-22T06:05:14Z",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "action": null,
-      "why": "1768 points, 526 comments on Hacker News.",
+      "why": "1773 points, 528 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51002442",
-      "score": 68
+      "score": 67
     },
     {
       "id": "hn-50992330",
@@ -92,7 +92,7 @@
       "action": null,
       "why": "334 points, 101 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=50992330",
-      "score": 62
+      "score": 61
     },
     {
       "id": "hn-51055600",
@@ -101,9 +101,9 @@
       "date": "2026-12-26T00:25:10Z",
       "title": "Bash is the only tool a coding agent needs",
       "action": null,
-      "why": "106 points, 108 comments on Hacker News.",
+      "why": "116 points, 116 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51055600",
-      "score": 38
+      "score": 39
     },
     {
       "id": "hn-51025085",
@@ -112,9 +112,9 @@
       "date": "2026-12-23T16:17:24Z",
       "title": "OpenAI also becomes unusable – what next?",
       "action": null,
-      "why": "99 points, 94 comments on Hacker News.",
+      "why": "99 points, 93 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51025085",
-      "score": 33
+      "score": 32
     },
     {
       "id": "cc-2.1.354-3",
@@ -126,7 +126,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.354-4",
@@ -138,7 +138,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.354-6",
@@ -150,7 +150,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.354-7",
@@ -162,7 +162,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.354-8",
@@ -174,7 +174,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 31
+      "score": 29
     },
     {
       "id": "cc-2.1.354-10",
@@ -186,17 +186,6 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 31
-    },
-    {
-      "id": "hn-50967147",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-19T16:58:16Z",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "action": null,
-      "why": "117 points, 34 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50967147",
       "score": 29
     }
   ]
