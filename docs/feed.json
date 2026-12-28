@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-27T13:08:48.611Z",
+  "generated": "2026-12-28T16:31:40.810Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "hn-51019938",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-23T08:07:08Z",
+      "title": "Tell HN: Claude is stopping my everything",
+      "action": null,
+      "why": "1650 points, 748 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "score": 67
+    },
     {
       "id": "hn-51010756",
       "kind": "news",
@@ -11,18 +22,7 @@
       "action": null,
       "why": "537 points, 539 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 67
-    },
-    {
-      "id": "hn-51010557",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-22T18:00:00Z",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "action": null,
-      "why": "355 points, 185 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "score": 67
+      "score": 66
     },
     {
       "id": "cc-2.1.354-0",
@@ -34,7 +34,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 64
+      "score": 61
     },
     {
       "id": "cc-2.1.354-1",
@@ -46,21 +46,21 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 64
-    },
-    {
-      "id": "rel-openai/codex-rust-v0.180.0",
-      "kind": "new",
-      "tool": "Codex",
-      "date": "2026-12-23T01:47:07Z",
-      "title": "Codex 0.180.0: Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`.",
-      "action": null,
-      "why": "Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. · Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies.",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-      "score": 51
+      "score": 61
     }
   ],
   "more": [
+    {
+      "id": "hn-51010557",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-22T18:00:00Z",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "action": null,
+      "why": "355 points, 185 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "score": 66
+    },
     {
       "id": "hn-51002896",
       "kind": "news",
@@ -68,31 +68,9 @@
       "date": "2026-12-22T07:21:28Z",
       "title": "Ask HN: Where did you move to from Claude Code",
       "action": null,
-      "why": "1414 points, 562 comments on Hacker News.",
+      "why": "1417 points, 564 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 67
-    },
-    {
-      "id": "hn-51002442",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-22T06:05:14Z",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "action": null,
-      "why": "1773 points, 528 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51002442",
-      "score": 67
-    },
-    {
-      "id": "hn-50992330",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-21T15:50:02Z",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "action": null,
-      "why": "334 points, 101 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=50992330",
-      "score": 61
+      "score": 66
     },
     {
       "id": "hn-51055600",
@@ -101,20 +79,9 @@
       "date": "2026-12-26T00:25:10Z",
       "title": "Bash is the only tool a coding agent needs",
       "action": null,
-      "why": "116 points, 116 comments on Hacker News.",
+      "why": "116 points, 118 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51055600",
-      "score": 39
-    },
-    {
-      "id": "hn-51025085",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-23T16:17:24Z",
-      "title": "OpenAI also becomes unusable – what next?",
-      "action": null,
-      "why": "99 points, 93 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51025085",
-      "score": 32
+      "score": 38
     },
     {
       "id": "cc-2.1.354-3",
@@ -126,7 +93,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 29
+      "score": 26
     },
     {
       "id": "cc-2.1.354-4",
@@ -138,7 +105,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 29
+      "score": 26
     },
     {
       "id": "cc-2.1.354-6",
@@ -150,7 +117,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 29
+      "score": 26
     },
     {
       "id": "cc-2.1.354-7",
@@ -162,7 +129,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 29
+      "score": 26
     },
     {
       "id": "cc-2.1.354-8",
@@ -174,7 +141,7 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 29
+      "score": 26
     },
     {
       "id": "cc-2.1.354-10",
@@ -186,7 +153,18 @@
       "why": "Added in v2.1.354.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "tipId": null,
-      "score": 29
+      "score": 26
+    },
+    {
+      "id": "hn-51067587",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-26T22:31:58Z",
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "action": null,
+      "why": "61 points, 71 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51067587",
+      "score": 25
     }
   ]
 }
