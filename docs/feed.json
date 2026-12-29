@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-28T16:31:40.810Z",
+  "generated": "2026-12-29T14:59:20.420Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "hn-51050528",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-25T15:34:21Z",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "action": null,
+      "why": "350 points, 248 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "score": 68
+    },
+    {
+      "id": "hn-51025030",
+      "kind": "news",
+      "tool": "Community",
+      "date": "2026-12-23T16:13:27Z",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "action": null,
+      "why": "262 points, 370 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "score": 66
+    }
+  ],
+  "more": [
     {
       "id": "hn-51019938",
       "kind": "news",
@@ -9,9 +33,9 @@
       "date": "2026-12-23T08:07:08Z",
       "title": "Tell HN: Claude is stopping my everything",
       "action": null,
-      "why": "1650 points, 748 comments on Hacker News.",
+      "why": "1651 points, 750 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 67
+      "score": 66
     },
     {
       "id": "hn-51010756",
@@ -22,34 +46,8 @@
       "action": null,
       "why": "537 points, 539 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 66
+      "score": 65
     },
-    {
-      "id": "cc-2.1.354-0",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-21T19:35:06Z",
-      "title": "Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
-      "action": null,
-      "why": "Added in v2.1.354.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tipId": null,
-      "score": 61
-    },
-    {
-      "id": "cc-2.1.354-1",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-21T19:35:06Z",
-      "title": "Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
-      "action": null,
-      "why": "Added in v2.1.354.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tipId": null,
-      "score": 61
-    }
-  ],
-  "more": [
     {
       "id": "hn-51010557",
       "kind": "news",
@@ -59,18 +57,18 @@
       "action": null,
       "why": "355 points, 185 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51010557",
-      "score": 66
+      "score": 65
     },
     {
-      "id": "hn-51002896",
+      "id": "hn-51010508",
       "kind": "news",
       "tool": "Community",
-      "date": "2026-12-22T07:21:28Z",
-      "title": "Ask HN: Where did you move to from Claude Code",
+      "date": "2026-12-22T17:56:45Z",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
       "action": null,
-      "why": "1417 points, 564 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 66
+      "why": "238 points, 103 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51010508",
+      "score": 58
     },
     {
       "id": "hn-51055600",
@@ -81,79 +79,7 @@
       "action": null,
       "why": "116 points, 118 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51055600",
-      "score": 38
-    },
-    {
-      "id": "cc-2.1.354-3",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-21T19:35:06Z",
-      "title": "sending local files to connectors that support it (terminal, VS Code, desktop app; not `-p`). Claude asks before the first file to each. On Team and Enterprise,",
-      "action": null,
-      "why": "Added in v2.1.354.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tipId": null,
-      "score": 26
-    },
-    {
-      "id": "cc-2.1.354-4",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-21T19:35:06Z",
-      "title": "saving files that connectors offer, in `connector-downloads` under `~/.claude/projects` (terminal, VS Code, desktop app; not `-p`). On Team and Enterprise, an o",
-      "action": null,
-      "why": "Added in v2.1.354.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tipId": null,
-      "score": 26
-    },
-    {
-      "id": "cc-2.1.354-6",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-21T19:35:06Z",
-      "title": "`sandbox.filesystem.ask`: paths that sandboxed commands can't open until you allow them on a prompt",
-      "action": null,
-      "why": "Added in v2.1.354.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tipId": null,
-      "score": 26
-    },
-    {
-      "id": "cc-2.1.354-7",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-21T19:35:06Z",
-      "title": "a notice when you resume a conversation in a terminal while it's still open in the desktop app or another terminal, because the two can't see each other's work",
-      "action": null,
-      "why": "Added in v2.1.354.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tipId": null,
-      "score": 26
-    },
-    {
-      "id": "cc-2.1.354-8",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-21T19:35:06Z",
-      "title": "a start-up warning and a `/status` line when auto memory's `MEMORY.md` is over its 200-line or 25KB load limit",
-      "action": null,
-      "why": "Added in v2.1.354.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tipId": null,
-      "score": 26
-    },
-    {
-      "id": "cc-2.1.354-10",
-      "kind": "new",
-      "tool": "Claude Code",
-      "date": "2026-12-21T19:35:06Z",
-      "title": "image thumbnails to the fullscreen transcript in iTerm2 3.7.9 and later, except in tmux and on third-party providers",
-      "action": null,
-      "why": "Added in v2.1.354.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tipId": null,
-      "score": 26
+      "score": 37
     },
     {
       "id": "hn-51067587",
@@ -162,7 +88,7 @@
       "date": "2026-12-26T22:31:58Z",
       "title": "Ask HN: What skills do you want to develop or improve in 2027?",
       "action": null,
-      "why": "61 points, 71 comments on Hacker News.",
+      "why": "64 points, 74 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51067587",
       "score": 25
     }
