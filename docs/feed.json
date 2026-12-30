@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T14:59:20.420Z",
+  "generated": "2026-12-30T14:15:13.020Z",
   "window_days": 7,
   "items": [
     {
@@ -9,9 +9,9 @@
       "date": "2026-12-25T15:34:21Z",
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "action": null,
-      "why": "350 points, 248 comments on Hacker News.",
+      "why": "352 points, 249 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51050528",
-      "score": 68
+      "score": 67
     },
     {
       "id": "hn-51025030",
@@ -22,54 +22,10 @@
       "action": null,
       "why": "262 points, 370 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51025030",
-      "score": 66
+      "score": 65
     }
   ],
   "more": [
-    {
-      "id": "hn-51019938",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-23T08:07:08Z",
-      "title": "Tell HN: Claude is stopping my everything",
-      "action": null,
-      "why": "1651 points, 750 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 66
-    },
-    {
-      "id": "hn-51010756",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-22T18:13:58Z",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "action": null,
-      "why": "537 points, 539 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "score": 65
-    },
-    {
-      "id": "hn-51010557",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-22T18:00:00Z",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "action": null,
-      "why": "355 points, 185 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "score": 65
-    },
-    {
-      "id": "hn-51010508",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-22T17:56:45Z",
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "action": null,
-      "why": "238 points, 103 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51010508",
-      "score": 58
-    },
     {
       "id": "hn-51055600",
       "kind": "news",
@@ -79,18 +35,18 @@
       "action": null,
       "why": "116 points, 118 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51055600",
-      "score": 37
+      "score": 36
     },
     {
-      "id": "hn-51067587",
+      "id": "hn-51025085",
       "kind": "news",
       "tool": "Community",
-      "date": "2026-12-26T22:31:58Z",
-      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "date": "2026-12-23T16:17:24Z",
+      "title": "OpenAI also becomes unusable – what next?",
       "action": null,
-      "why": "64 points, 74 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51067587",
-      "score": 25
+      "why": "99 points, 94 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "score": 29
     }
   ]
 }
