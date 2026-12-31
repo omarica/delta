@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T14:15:13.020Z",
+  "generated": "2026-12-31T14:28:00.634Z",
   "window_days": 7,
   "items": [
     {
@@ -11,21 +11,8 @@
       "action": null,
       "why": "352 points, 249 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51050528",
-      "score": 67
+      "score": 66
     },
-    {
-      "id": "hn-51025030",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-23T16:13:27Z",
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "action": null,
-      "why": "262 points, 370 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "score": 65
-    }
-  ],
-  "more": [
     {
       "id": "hn-51055600",
       "kind": "news",
@@ -35,18 +22,8 @@
       "action": null,
       "why": "116 points, 118 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51055600",
-      "score": 36
-    },
-    {
-      "id": "hn-51025085",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-23T16:17:24Z",
-      "title": "OpenAI also becomes unusable – what next?",
-      "action": null,
-      "why": "99 points, 94 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51025085",
-      "score": 29
+      "score": 35
     }
-  ]
+  ],
+  "more": []
 }
