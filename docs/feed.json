@@ -1,17 +1,17 @@
 {
-  "generated": "2027-01-01T14:55:49.394Z",
+  "generated": "2027-01-02T13:37:55.464Z",
   "window_days": 7,
   "items": [
     {
-      "id": "hn-51050528",
+      "id": "hn-51148557",
       "kind": "news",
       "tool": "Community",
-      "date": "2026-12-25T15:34:21Z",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "date": "2027-01-01T16:38:30Z",
+      "title": "Newer Claude seems more willing to implement user tracking",
       "action": null,
-      "why": "352 points, 249 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "score": 65
+      "why": "326 points, 117 comments on Hacker News.",
+      "url": "https://news.ycombinator.com/item?id=51148557",
+      "score": 67
     },
     {
       "id": "hn-51140488",
@@ -20,22 +20,10 @@
       "date": "2026-12-31T23:58:38Z",
       "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
       "action": null,
-      "why": "146 points, 131 comments on Hacker News.",
+      "why": "157 points, 145 comments on Hacker News.",
       "url": "https://news.ycombinator.com/item?id=51140488",
-      "score": 47
+      "score": 49
     }
   ],
-  "more": [
-    {
-      "id": "hn-51055600",
-      "kind": "news",
-      "tool": "Community",
-      "date": "2026-12-26T00:25:10Z",
-      "title": "Bash is the only tool a coding agent needs",
-      "action": null,
-      "why": "116 points, 118 comments on Hacker News.",
-      "url": "https://news.ycombinator.com/item?id=51055600",
-      "score": 34
-    }
-  ]
+  "more": []
 }
